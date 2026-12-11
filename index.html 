@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUPER LITE - G0SN3T</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;text-decoration:none}
+body{background:#fff;color:#111}
+.ads, .ad, [id*="ads"], iframe[src*="doubleclick"]{display:none!important}
+.header{background:#E62117;padding:10px 14px 14px}
+.top-row{display:flex;justify-content:space-between;align-items:center}
+.logo{color:white}.logo b{font-size:20px;letter-spacing:1px}.logo small{display:block;font-size:10px;letter-spacing:3px;color:#ffdada;margin-top:1px}
+.contador-top{background:rgba(0,0,0,.25);color:white;padding:6px 10px;border-radius:20px;font-size:11px;font-weight:bold}
+.search{background:white;border-radius:30px;display:flex;align-items:center;padding:12px 14px;gap:10px;margin-top:10px}
+.search img{width:20px;height:20px}.search input{border:none;outline:none;flex:1;font-size:16px}
+.search .user{width:28px;height:28px;border-radius:50%;background:#E62117;color:white;display:flex;align-items:center;justify-content:center;font-weight:bold}
+.barra{height:6px;background:rgba(255,255,255,.3);border-radius:20px;margin-top:10px;overflow:hidden}.barra div{height:100%;background:white;width:100%}
+.grid{padding:20px 14px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px 10px}
+.item{text-align:center;display:block;color:#111}
+.icon{width:64px;height:64px;background:white;border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto;box-shadow:0 2px 8px rgba(0,0,0,.08);border:1px solid #eee;overflow:hidden}
+.icon img{width:38px;height:38px;object-fit:contain}.item p{font-size:13px;margin-top:8px;font-weight:600;color:#111}
+.contador-abajo{margin:0 14px 10px;background:#111;color:white;border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;font-size:12px}
+.contador-abajo b{font-size:16px}.contador-abajo small{color:#aaa}
+.perfil-btn{margin:0 14px 20px;background:#25D366;color:white;border-radius:14px;padding:13px;text-align:center;font-weight:bold;font-size:14px;display:block}
+.perfil-btn small{display:block;font-weight:normal;font-size:11px;margin-top:2px}
+.estado{margin:0 14px 10px;font-size:11px;color:#666;text-align:center}
+.popup{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:100;display:flex;align-items:center;justify-content:center;padding:20px}
+.popup .caja{background:white;border-radius:20px;padding:22px;text-align:center;max-width:340px;width:100%}
+.popup .caja b{font-size:20px}.popup .lite{color:#E62117;font-size:11px;letter-spacing:3px}
+.popup .caja p{font-size:13px;color:#555;line-height:19px;margin:12px 0}.popup .mb{font-size:32px;font-weight:bold;color:#E62117}
+.popup button{background:#E62117;color:white;border:none;padding:12px;width:100%;border-radius:20px;font-weight:bold;font-size:15px;cursor:pointer;margin-top:10px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:100;display:none;align-items:flex-end;justify-content:center}
+.modal.activo{display:flex}.modal .caja{background:white;width:100%;max-width:420px;border-radius:22px 22px 0 0;padding:20px}
+.modal .caja h3{font-size:18px}.modal .caja p{font-size:12px;color:#666;margin:6px 0 14px}
+.btn-ws{background:#25D366;color:white;display:block;text-align:center;padding:13px;border-radius:14px;font-weight:bold;margin-top:10px;font-size:14px}
+.btn-grupo{background:#111;color:white;display:block;text-align:center;padding:13px;border-radius:14px;font-weight:bold;margin-top:10px;font-size:14px}
+.btn-cerrar{background:#eee;color:#111;display:block;text-align:center;padding:12px;border-radius:14px;font-weight:bold;margin-top:10px;border:none;width:100%}
+.sinmb{position:fixed;inset:0;background:#000;z-index:101;display:none;align-items:center;justify-content:center;padding:20px;text-align:center;color:white}
+.sinmb.activo{display:flex}.sinmb h2{font-size:26px;color:#E62117}.sinmb p{margin:12px 0;color:#ccc;font-size:14px}.sinmb button{background:#E62117;color:white;border:none;padding:12px 20px;border-radius:20px;font-weight:bold}
+</style>
+</head>
+<body>
+<div class="header">
+<div class="top-row"><div class="logo"><b>SUPER LITE</b><small>G0SN3T</small></div><div class="contador-top">Te quedan: <span id="mbTop">800</span> MB</div></div>
+<form class="search" action="https://www.google.com/search" method="GET"><img src="https://cdn-icons-png.flaticon.com/512/54/54481.png"><input name="q" placeholder="Busca o escribe un sitio web" required><div class="user">G</div></form>
+<div class="barra"><div id="barraTop"></div></div>
+</div>
+<p class="estado" id="estado">🟢 Listo bro, toca una app, ve videos y cuando regreses se descuenta solo</p>
+<div class="grid">
+<a class="item" href="https://www.youtube.com/" onclick="salirApp()"><div class="icon"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png"></div><p>Youtube</p></a>
+<a class="item" href="https://www.twitch.tv/" onclick="salirApp()"><div class="icon"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968819.png"></div><p>Twitch</p></a>
+<a class="item" href="https://www.tiktok.com/" onclick="salirApp()"><div class="icon"><img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png"></div><p>Tiktok</p></a>
+<a class="item" href="https://rumble.com/" onclick="salirApp()"><div class="icon"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968852.png"></div><p>Rumble</p></a>
+<a class="item" href="https://www.youtube.com/feed/subscriptions" onclick="salirApp()"><div class="icon"><img src="https://cdn-icons-png.flaticon.com/512/1828/1828971.png"></div><p>Favoritos</p></a>
+<a class="item" href="https://www.youtube.com/feed/history" onclick="salirApp()"><div class="icon"><img src="https://cdn-icons-png.flaticon.com/512/2961/2961635.png"></div><p>Historial</p></a>
+<a class="item" href="https://www.youtube.com/account" onclick="salirApp()"><div class="icon"><img src="https://cdn-icons-png.flaticon.com/512/3524/3524659.png"></div><p>Ajustes</p></a>
+<a class="item" href="https://www.youtube.com/" onclick="salirApp()"><div class="icon"><img src="https://cdn-icons-png.flaticon.com/512/1828/1828640.png"></div><p>Ahorro</p></a>
+</div>
+<div class="contador-abajo"><div><small>Tu plan diario</small><br><b><span id="mbAbajo">800</span> MB restantes</b></div><div style="text-align:right"><small>Ahorro</small><br><b style="color:#00e676">90% ACTIVO</b></div></div>
+<a class="perfil-btn" href="javascript:void(0)" onclick="abrirPerfil()">👤 PERFIL - GRUPOS / DESARROLLADOR<small>Toca para ver WhatsApp y Grupo</small></a>
+
+<!-- POPUP 1 VEZ AL DIA -->
+<div class="popup" id="popup"><div class="caja"><div class="lite">G0SN3T • SUPER LITE</div><b>¡Bienvenido a SUPER LITE!</b><div class="mb">800 MB</div><p>Te damos <b>800 MB diario</b> gratis.<br><br><b>Ahorra hasta el 90% de tus datos.</b><br>Sin anuncios. Más velocidad.<br><br><b>Ya NO se gasta por tocar.</b><br>Se gasta según el tiempo que pases viendo videos, películas y buscando. Como una recarga normal.<br><br>Sin estos 800 MB ya no puedes seguir navegando.</p><button onclick="cerrarPopup()">EMPEZAR A NAVEGAR</button><div style="font-size:11px;color:#999;margin-top:8px">Bloqueador de anuncios ACTIVADO</div></div></div>
+
+<!-- PERFIL -->
+<div class="modal" id="modalPerfil"><div class="caja">
+<h3>👤 Perfil - SUPER LITE</h3><p>G0SN3T • SUPER LITE • Grupos Desarrollador</p>
+<div style="background:#f5f5f5;border-radius:14px;padding:12px"><b>Desarrollador</b><br><small style="font-size:13px;color:#111">Grupos Desarrollador - G0SN3T</small><br><small style="font-size:13px">📱 +505 8401853</small></div>
+<a class="btn-ws" href="https://wa.me/5058401853?text=Hola%20bro%2C%20soy%20de%20SUPER%20LITE%20G0SN3T" target="_blank">💬 HABLAR CON DESARROLLADOR - WhatsApp</a>
+<a class="btn-grupo" href="https://chat.whatsapp.com/ElUbrqxEAI77UtlTNie8jU?s=cl&p=a&iam=2" target="_blank">👥 UNIRME AL GRUPO OFICIAL</a>
+<button class="btn-cerrar" onclick="cerrarPerfil()">CERRAR</button>
+</div></div>
+
+<div class="sinmb" id="sinmb"><div><h2>¡YA NO TIENES MB!</h2><p>Se te acabaron tus 800 MB diarios, bro.<br><br>Ya no puedes seguir navegando hoy.<br>Mañana se recargan solos tus 800 MB.</p><button onclick="document.getElementById('sinmb').classList.remove('activo')">ENTENDIDO</button></div></div>
+
+<script>
+let hoy = new Date().toDateString();
+if(localStorage.getItem('superlite_dia') !== hoy){ localStorage.setItem('superlite_dia', hoy); localStorage.setItem('superlite_mb', '800'); localStorage.removeItem('superlite_popup'); }
+let mb = parseFloat(localStorage.getItem('superlite_mb') || '800');
+function actualizar(){
+  let e = Math.floor(mb);
+  document.getElementById('mbTop').innerText = e;
+  document.getElementById('mbAbajo').innerText = e;
+  document.getElementById('barraTop').style.width = (mb/800*100) + '%';
+  if(mb <= 0) document.getElementById('sinmb').classList.add('activo');
+}
+// POPUP SOLO 1 VEZ AL DIA, BRO - YA NO JODE
+if(localStorage.getItem('superlite_popup') === hoy){ document.getElementById('popup').style.display='none'; }
+function cerrarPopup(){ document.getElementById('popup').style.display='none'; localStorage.setItem('superlite_popup', hoy); }
+function abrirPerfil(){ document.getElementById('modalPerfil').classList.add('activo'); }
+function cerrarPerfil(){ document.getElementById('modalPerfil').classList.remove('activo'); }
+// CUANDO TOCAS UNA APP, GUARDA LA HORA DE SALIDA, BRO
+function salirApp(){ localStorage.setItem('superlite_salida', Date.now()); }
+// CUANDO REGRESAS, CALCULA CUANTO ESTUVISTE AFUERA Y DESCUENTA, BRO - COMO RECARGA REAL
+let salida = localStorage.getItem('superlite_salida');
+if(salida){
+  let minutos = (Date.now() - parseInt(salida)) / 60000;
+  if(minutos > 0.2 && minutos < 300){
+    let gasto = minutos * 3; // 3 MB por minuto viendo, bro
+    mb = mb - gasto;
+    if(mb < 0) mb = 0;
+    localStorage.setItem('superlite_mb', mb);
+    document.getElementById('estado').innerText = '✅ Regresaste bro, estuviste ' + Math.floor(minutos) + ' min viendo y se te descontaron ' + Math.floor(gasto) + ' MB';
+  }
+  localStorage.removeItem('superlite_salida');
+}
+actualizar();
+</script>
+</body>
+</html>
